@@ -1,0 +1,10 @@
+{
+  "validUser": {
+    "username": "cypress_usuario",
+    "password": "cypress_testando"
+  },
+  "invalidUser": {
+    "username": "usuario_invalido",
+    "password": "senha_errada"
+  }
+}
