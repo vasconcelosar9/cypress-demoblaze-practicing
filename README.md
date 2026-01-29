@@ -12,7 +12,7 @@ O foco está em:
 - Entender fluxo de testes E2E em aplicações web
 - Trabalhar com comandos customizados, fixtures e validações de UI
 
-O site utilizado para os testes é o **Demoblaze** (site público de demonstração).
+O site utilizado para os testes é o **Demoblaze** (https://demoblaze.com) (site público de demonstração).
 
 ---
 
